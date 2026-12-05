@@ -53,3 +53,7 @@ migrations.json
 .netlify
 .vercel
 dist-portable/
+
+# Tauri build output
+src-tauri/target/
+src-tauri/gen/
