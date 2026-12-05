@@ -1,0 +1,6 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "dice",
+  "pages_build_output_dir": "./dist/dice",
+  "compatibility_date": "2025-12-25"
+}
