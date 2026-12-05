@@ -52,3 +52,4 @@ migrations.json
 # Local Netlify folder
 .netlify
 .vercel
+dist-portable/
