@@ -16,6 +16,7 @@
     "predeploy": "npm run build",
     "deploy": "node ./scripts/deploy-version.js",
     "portable": "npm run build && node ./scripts/make-portable.js",
+    "tauri": "tauri",
     "lint": "nx lint",
     "fix": "run-s fix:*",
     "fix:prettier": "prettier \"src/**/*.{js,ts,html}\" --write",
