@@ -71,6 +71,7 @@
     "@angular/compiler-cli": "17.3.9",
     "@nx/workspace": "19.6.5",
     "@schematics/angular": "17.3.9",
+    "@tauri-apps/cli": "^2.13.0",
     "@types/crypto-js": "^4.1.1",
     "@types/jasmine": "4.0.3",
     "@types/node": "18.19.9",

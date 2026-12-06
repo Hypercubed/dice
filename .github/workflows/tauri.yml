@@ -49,3 +49,15 @@ jobs:
           tagName: ${{ github.ref_name }}
           releaseName: 'DICE ${{ github.ref_name }}'
           releaseDraft: true
+
+      - name: Rename raw exe (Windows portable)
+        if: matrix.os == 'windows-latest'
+        run: cp src-tauri/target/release/dice.exe src-tauri/target/release/DICE-portable.exe
+
+      - name: Attach portable exe to release
+        if: matrix.os == 'windows-latest'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          draft: true
+          files: src-tauri/target/release/DICE-portable.exe
